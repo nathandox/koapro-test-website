@@ -101,3 +101,4 @@
   #koa-promo .kp-close { right:6px; top:3px; transform:none; width:22px; height:22px; }
   #koa-promo .kp-close:active { transform:scale(.92); }
 }
+#main-nav .koa-item[data-menu="about"] .koa-preview img { object-position:75% center; }
