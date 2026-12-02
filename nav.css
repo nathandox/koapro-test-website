@@ -63,3 +63,41 @@
 @media (max-width:600px) { #main-nav .koa-logo img { height:72px; } #main-nav .koa-bar { padding:0 18px; } }
 #main-nav .mobile-sa-cities a:last-child { margin-top:0; }
 #main-nav .koa-link span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+/* Seasonal promo banner (injected by nav.js until it expires) */
+#koa-promo { position:fixed; top:0; left:0; right:0; z-index:202; overflow:hidden; color:#fff; font-family:'Poppins',sans-serif;
+  background:
+    radial-gradient(40% 180% at 12% 50%, rgba(59,189,245,0.16), transparent 70%),
+    radial-gradient(40% 180% at 88% 50%, rgba(59,189,245,0.16), transparent 70%),
+    linear-gradient(180deg, #0a1a2c 0%, #061220 100%); }
+#koa-promo::after { content:''; position:absolute; left:0; right:0; bottom:0; height:1px; background:linear-gradient(90deg, transparent, rgba(59,189,245,0.9) 30%, rgba(255,255,255,0.9) 50%, rgba(59,189,245,0.9) 70%, transparent); opacity:.7; }
+#koa-promo .kp-inner { position:relative; z-index:2; max-width:1240px; margin:0 auto; min-height:46px; padding:7px 60px; display:flex; align-items:center; justify-content:center; gap:22px; }
+#koa-promo .kp-dates { display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:rgba(255,255,255,0.72); white-space:nowrap; }
+#koa-promo .kp-dates svg { width:14px; height:14px; color:#9edcf8; }
+#koa-promo .kp-rule { width:1px; height:18px; background:rgba(255,255,255,0.18); }
+#koa-promo .kp-offer { font-size:14.5px; font-weight:400; color:rgba(255,255,255,0.86); white-space:nowrap; }
+#koa-promo .kp-offer b { font-weight:700; color:#fff; }
+#koa-promo .kp-book { display:inline-flex; align-items:center; gap:6px; font-size:13.5px; font-weight:600; color:#fff; text-decoration:none; white-space:nowrap; }
+#koa-promo .kp-book span { border-bottom:1.5px solid #3BBDF5; padding-bottom:1px; }
+#koa-promo .kp-book svg { width:14px; height:14px; transition:transform .25s cubic-bezier(.34,1.56,.64,1); }
+#koa-promo .kp-book:hover svg { transform:translateX(3px); }
+#koa-promo .kp-book:active { opacity:.8; }
+#koa-promo .kp-close { position:absolute; right:16px; top:50%; transform:translateY(-50%); z-index:3; width:28px; height:28px; display:flex; align-items:center; justify-content:center; border-radius:50%; border:none; background:transparent; color:rgba(255,255,255,0.55); cursor:pointer; transition:opacity .2s ease,transform .2s ease; }
+#koa-promo .kp-close svg { width:14px; height:14px; }
+#koa-promo .kp-close:hover { color:#fff; background:rgba(255,255,255,0.08); }
+#koa-promo .kp-close:active { transform:translateY(-50%) scale(.92); }
+#koa-promo .kp-book:focus-visible, #koa-promo .kp-close:focus-visible { outline:2px solid #9edcf8; outline-offset:3px; }
+#koa-promo .kp-snow { position:absolute; inset:0; z-index:1; pointer-events:none; }
+#koa-promo .kp-flake { position:absolute; top:-6px; border-radius:50%; background:#fff; opacity:0; animation:kpFall linear infinite; }
+#koa-promo .kp-flake.soft { filter:blur(1px); }
+@keyframes kpFall { 0% { transform:translate3d(0,-6px,0); opacity:0; } 20% { opacity:var(--o,.6); } 80% { opacity:var(--o,.6); } 100% { transform:translate3d(var(--dx,8px),var(--fall,60px),0); opacity:0; } }
+@media (prefers-reduced-motion:reduce) { #koa-promo .kp-flake { display:none; } }
+@media (max-width:760px) {
+  #koa-promo .kp-inner { flex-direction:column; gap:4px; padding:7px 40px 9px; min-height:0; }
+  #koa-promo .kp-rule { display:none; }
+  #koa-promo .kp-dates { font-size:10px; letter-spacing:0.2em; }
+  #koa-promo .kp-offer { font-size:13px; white-space:normal; text-align:center; }
+  #koa-promo .kp-book { font-size:12.5px; }
+  #koa-promo .kp-close { right:6px; top:3px; transform:none; width:22px; height:22px; }
+  #koa-promo .kp-close:active { transform:scale(.92); }
+}
