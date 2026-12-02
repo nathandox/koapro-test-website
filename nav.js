@@ -61,7 +61,7 @@
 (function () {
   var ENDS = Date.parse('2027-01-01T05:00:00Z'); // midnight ET after Dec 31
   var KEY = 'koaPromoGift2026Closed';
-  var LINK = 'https://app.urable.com/virtual-shop/w4wNh0LRbxnCwDWP9tbr';
+  var LINK = 'https://app.urable.com/virtual-shop/w4wNh0LRbxnCwDWP9tbr/L0YJUXLb5Fa27YJLLodj';
   if (Date.now() >= ENDS) return;
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
 
