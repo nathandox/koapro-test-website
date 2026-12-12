@@ -47,14 +47,5 @@ Disallow: /generate-pdf.mjs
 Disallow: /serve.mjs
 Disallow: /screenshot.mjs
 
-# New city landing pages — all indexable
-Allow: /vienna.html
-Allow: /reston.html
-Allow: /herndon.html
-Allow: /south-riding.html
-Allow: /purcellville.html
-Allow: /warrenton.html
-Allow: /upperville.html
-Allow: /the-plains.html
 
 Sitemap: https://koaprodetail.com/sitemap.xml
