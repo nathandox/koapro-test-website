@@ -40,7 +40,6 @@ SERVICES & STARTING PRICES:
 - Full Detail (interior + exterior): from $279
 - Paint Correction: from $395 (removes swirls, scratches, oxidation)
 - Ceramic Coating: from $649 (long-term paint protection)
-- Paint Protection Film (PPF): contact for quote, 10-year warranty
 - Aviation Detailing: contact for quote (aircraft interiors & exteriors)
 - Marine Detailing: contact for quote (boats & watercraft)
 - Corporate Fleet: contact for quote (volume pricing available)

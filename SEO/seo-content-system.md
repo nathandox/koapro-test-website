@@ -33,7 +33,7 @@ The Northern Virginia mobile detailing market is fragmented. Most competitors se
 | Cluster | Theme | Intent |
 |---|---|---|
 | A | Mobile detailing + location (Leesburg, Ashburn, McLean, Great Falls…) | BOFU |
-| B | Service-specific (ceramic coating, paint correction, interior, exterior, PPF) | Commercial |
+| B | Service-specific (ceramic coating, paint correction, interior, exterior) | Commercial |
 | C | NoVA-specific threats (road salt, UV, freeze-thaw, tree sap, pollen) | Informational |
 | D | Aviation detailing (Leesburg Executive, Manassas Regional, Dulles) | Informational + BOFU |
 | E | Education + comparison (mobile vs. shop, ceramic vs. wax, how often) | Informational |
@@ -72,9 +72,8 @@ The Northern Virginia mobile detailing market is fragmented. Most competitors se
 | 12 | Mobile Car Detailing in Great Falls, VA: Estate-Level Service Brought to You | mobile detailing Great Falls VA | car detailing Great Falls, estate car care Northern Virginia | BOFU |
 | 13 | Mobile Detailing in Leesburg, VA: What Residents Need to Know | mobile detailing Leesburg VA | car detailing Leesburg, Loudoun County mobile detail | BOFU |
 | 14 | Mobile Detailing in Middleburg, VA: Hunt Country's Best-Kept Secret | mobile detailing Middleburg VA | car detailing Middleburg, equestrian community car care | BOFU |
-| 15 | How to Protect a Luxury Vehicle in Northern Virginia | luxury car detailing Northern Virginia | ceramic coating luxury car, paint protection film vs ceramic | Commercial |
+| 15 | How to Protect a Luxury Vehicle in Northern Virginia | luxury car detailing Northern Virginia | ceramic coating luxury car | Commercial |
 | 16 | Interior Car Detailing: How to Eliminate Odors, Stains, and Sun Damage | interior car detailing | car interior cleaning, remove car odor, leather conditioning | Informational |
-| 17 | Paint Protection Film (PPF) in Northern Virginia: What You Need to Know | paint protection film Northern Virginia | liquid PPF Northern Virginia, PPF vs ceramic coating | Commercial |
 | 18 | How to Keep Your Ceramic Coating Looking New: A Maintenance Guide | ceramic coating maintenance | how to wash ceramic coated car, ceramic coating care | Informational |
 | 19 | Exterior Car Detailing: Why a Basic Car Wash Isn't Enough | exterior car detailing | full exterior detail, car detailing vs car wash | Informational |
 | 20 | Aviation Detailing in Northern Virginia: How to Keep Your Aircraft Looking Its Best | aviation detailing Virginia | aircraft detailing Manassas, plane detailing Dulles area | BOFU |
@@ -91,7 +90,7 @@ The Northern Virginia mobile detailing market is fragmented. Most competitors se
 
 ### Business Context Prompt (use for every post)
 
-> "Koa Pro Detail is a mobile auto and aviation detailing company serving Northern Virginia. Services: Interior Detail (from $179), Exterior Detail (from $155), Full Detail (from $279), Paint Correction (from $395), Ceramic Coating (from $649), Paint Protection Film, Aviation Detailing. Service area: Middleburg, Leesburg, Purcellville, Ashburn, Lansdowne, McLean, Great Falls, Vienna, Reston — covering Loudoun County, Fairfax County, and Fauquier County. We come to the customer — home, estate, hangar, or office. No drop-off required. 130+ five-star Google reviews. Fully mobile. Fully insured. Book at koaprodetail.com."
+> "Koa Pro Detail is a mobile auto and aviation detailing company serving Northern Virginia. Services: Interior Detail (from $179), Exterior Detail (from $155), Full Detail (from $279), Paint Correction (from $395), Ceramic Coating (from $649), Aviation Detailing. Service area: Middleburg, Leesburg, Purcellville, Ashburn, Lansdowne, McLean, Great Falls, Vienna, Reston — covering Loudoun County, Fairfax County, and Fauquier County. We come to the customer — home, estate, hangar, or office. No drop-off required. 130+ five-star Google reviews. Fully mobile. Fully insured. Book at koaprodetail.com."
 
 ### Internal Link Targets
 

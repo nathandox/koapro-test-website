@@ -11,7 +11,7 @@ const files = [
   'blog.html','book.html','ceramic-coating.html','contact.html',
   'corporate-fleet.html','great-falls.html','index.html','leesburg.html',
   'marine-detailing.html','mclean.html','middleburg.html',
-  'paint-correction.html','paint-protection-film.html'
+  'paint-correction.html'
 ];
 
 const OLD_CSS = '.nav-dropdown:hover .nav-dropdown-menu { display:block; }';
@@ -89,12 +89,12 @@ const OLD_FOOTER = `          <li><a href="leesburg.html">Luxury car detailing i
           <li><a href="mclean.html">Mobile detailing in Vienna, VA</a></li>
           <li><a href="mclean.html">Auto detailing in Reston, VA</a></li>
           <li><a href="mclean.html">Interior detailing in Herndon, VA</a></li>
-          <li><a href="great-falls.html">Paint protection film in Great Falls, VA</a></li>
+          <li><a href="great-falls.html">Paint correction in Great Falls, VA</a></li>
           <li><a href="middleburg.html">Premium detailing in Warrenton, VA</a></li>
           <li><a href="leesburg.html">Mobile detailing in Loudoun County, VA</a></li>
           <li><a href="mclean.html">Car detailing in Fairfax County, VA</a></li>
           <li><a href="middleburg.html">Auto detailing in Fauquier County, VA</a></li>
-          <li><a href="ashburn.html">Paint protection film in Ashburn, VA</a></li>`;
+          <li><a href="ashburn.html">Ceramic coating in Ashburn, VA</a></li>`;
 
 const NEW_FOOTER = `          <li><a href="leesburg.html">Mobile car detailing in Leesburg, VA</a></li>
           <li><a href="ashburn.html">Mobile detailing in Ashburn, VA</a></li>
