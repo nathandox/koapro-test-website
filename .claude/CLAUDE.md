@@ -26,7 +26,8 @@
 
 ## Output Defaults
 - Single `index.html` file, all styles inline, unless user says otherwise
-- Tailwind CSS via CDN: `<script src="https://cdn.tailwindcss.com"></script>`
+- Tailwind CSS is prebuilt, NOT the CDN (the CDN script slowed every page). Link `<link rel="stylesheet" href="tailwind.css" />` (`../tailwind.css` from `blog/`). After adding or changing Tailwind classes, run `npm run build:css` and commit the rebuilt `tailwind.css`. Never add `cdn.tailwindcss.com` back.
+- Photos: size images to about 2× their displayed width (1000px minimum), not straight-from-camera files.
 - Placeholder images: `https://placehold.co/WIDTHxHEIGHT`
 - Mobile-first responsive
 

@@ -357,8 +357,9 @@
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="tailwind.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" /></noscript>
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -2315,7 +2316,7 @@ function toggleFaq(btn) {
       data-layout-iframe-id="inline-0NApwwDxj13ZxO3VOFOt"
       data-form-id="0NApwwDxj13ZxO3VOFOt"
       title="Website Form (Nathan)"></iframe>
-    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+    <script defer src="https://link.msgsndr.com/js/form_embed.js"></script>
   </div>
 </div>
 
